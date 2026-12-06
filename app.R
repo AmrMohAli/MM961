@@ -8,6 +8,7 @@ source("functions.R", local = TRUE)
 # Note for WCAG 2.2 AA contrast with Nursery Teal (#2F7F7B) text:
 # - Blush sidebar lightened from #E8A0B4 to #F9E6EC
 # - Sunshine buttons lightened from #F2B705 to #F7CA44
+# - Background lightened from #FFF2E0 to #FFF8EE
 
 ui <- fluidPage(
   title = "Residue Explorer - ThinTin Toy Traders",
